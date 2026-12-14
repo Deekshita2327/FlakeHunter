@@ -1,0 +1,16 @@
+-------------------------------------------------------------------------------
+Test set: com.flakehunter.ControlledFlakyTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.046 s <<< FAILURE! -- in com.flakehunter.ControlledFlakyTest
+com.flakehunter.ControlledFlakyTest.testPaymentGatewayResponse -- Time elapsed: 0.025 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: Simulated intermittent payment gateway failure ==> expected: <false> but was: <true>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+	at org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:239)
+	at com.flakehunter.ControlledFlakyTest.testPaymentGatewayResponse(ControlledFlakyTest.java:14)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
